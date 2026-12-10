@@ -1,0 +1,284 @@
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Luxurious+Script&family=Space+Grotesk:wght@400;500;700&family=Tangerine:wght@400;700&family=Aboreto&display=swap');
+
+
+/* BORDER BOX */
+
+html {
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+
+/* COLOR PALETTE */
+
+:root {
+    --salmon: #E99A96;
+    --blush: #F2C1BE;
+    --forest: #142C29;
+    --dark-green: #0B1B1A;
+    --teal: #1bd9df;
+    --navy: #101B30;
+    --plum: #38283F;
+    --burgundy: #702F45;
+    --wine: #e40f41;
+    --ivory: #EADDD5;
+    --mint: #B7D0C3;
+}
+
+
+/* BODY */
+
+body {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background-color: var(--navy);
+    font-family: 'Space Grotesk', sans-serif;
+    line-height: 1.7;
+}
+
+
+/* HEADINGS */
+
+h1, h2, h3, h4 {
+    font-family: 'Aboreto', serif;
+    text-transform: uppercase;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    color: var(--ivory);
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    width: 100%;
+    background-color: var(--forest);
+}
+
+.container > * {
+    padding: 20px;
+}
+
+
+/* HEADER */
+
+header {
+    background: var(--navy);
+    flex: 1 0 100%;
+    order: 1;
+    border-bottom: 3px solid var(--burgundy);
+}
+
+header h1 {
+    color: var(--blush);
+    font-size: 38px;
+    font-weight: 400;
+}
+
+header h2 {
+    font-family: 'Tangerine', cursive;
+    font-size: 42px;
+    font-weight: 700;
+    text-transform: none;
+    color: var(--salmon);
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    background: var(--forest);
+    color: var(--ivory);
+    flex: 1 1 500px;
+    order: 3;
+}
+
+main h2 {
+    color: var(--blush);
+}
+
+main h3 {
+    color: var(--teal);
+    margin-top: 30px;
+}
+
+main p {
+    line-height: 1.8;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background: var(--plum);
+    color: var(--blush);
+    flex: 1 0 200px;
+    order: 2;
+}
+
+nav h2 {
+    color: var(--salmon);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    margin: 10px 0;
+}
+
+nav a {
+    display: block;
+    background-color: var(--navy);
+    color: var(--blush);
+    padding: 10px;
+    text-decoration: none;
+    font-family: 'Space Grotesk', sans-serif;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--wine);
+    color: var(--ivory);
+}
+
+
+/* ASIDE */
+
+aside {
+    background: var(--dark-green);
+    color: var(--mint);
+    flex: 1 0 200px;
+    order: 4;
+    border: 2px solid var(--teal);
+}
+
+aside h2 {
+    color: var(--salmon);
+}
+
+
+/* FOOTER */
+
+footer {
+    background: var(--burgundy);
+    color: var(--ivory);
+    flex: 1 0 100%;
+    order: 5;
+}
+
+footer h2 {
+    color: var(--blush);
+}
+
+
+/* LINKS */
+
+main a {
+    color: var(--teal);
+    font-weight: bold;
+}
+
+main a:hover {
+    color: var(--salmon);
+}
+
+
+/* PROPOSAL SECTIONS */
+
+main section {
+    border-bottom: 1px solid var(--burgundy);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+
+/* DECORATIVE TEXT */
+
+.decorative-text {
+    font-family: 'Luxurious Script', cursive;
+    color: var(--salmon);
+}
+
+
+/* BLOCKQUOTES */
+
+blockquote {
+    color: var(--salmon);
+    font-family: 'Luxurious Script', cursive;
+    font-size: 30px;
+    line-height: 1.4;
+    border-left: 3px solid var(--burgundy);
+    padding-left: 20px;
+}
+
+
+/* RESPONSIVE LAYOUT */
+
+@media screen and (max-width: 650px) {
+
+    .container {
+        display: block;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header h2 {
+        font-size: 34px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+}
+#map-title {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+#map-title:hover {
+    color: var(--salmon);
+}
+
+#map-description {
+    background-color: var(--dark-green);
+    padding: 15px;
+    border-left: 3px solid var(--burgundy);
+}
+#p5-title {
+    cursor: pointer;
+}
+.hanging-image {
+    width: 220px;
+    height: auto;
+    float: right;
+    margin: 10px 0 15px 20px;
+}
+
+section::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+body {
+    border: 2px solid #d875b5;
+    box-shadow:
+        0 0 8px #d875b5,
+        0 0 18px rgba(216, 117, 181, 0.5),
+        inset 0 0 8px rgba(216, 117, 181, 0.2);
+    min-height: 100vh;
+    box-sizing: border-box;
+}
