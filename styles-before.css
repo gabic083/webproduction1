@@ -1,0 +1,1121 @@
+
+/* GOOGLE FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400;1,700&family=Aboreto&family=Space+Grotesk:wght@400;500;700&family=Tangerine:wght@400;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Luxurious+Script&display=swap');
+
+
+/* BORDER BOX */
+
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+
+/* COLOR PALETTE */
+
+:root {
+    --salmon: #E99A96;
+    --blush: #F2C1BE;
+    --forest: #142C29;
+    --dark-green: #0B1B1A;
+    --teal: #22c2c7;
+    --blue: #263B59;
+    --navy: #101B30;
+    --purple: #41215b;
+    --plum: #38283F;
+    --burgundy: #986576;
+    --wine: #fa184d;
+    --ivory: #EADDD5;
+    --mint: #B7D0C3;
+
+    /* POETRY COLORS */
+    --parchment: #E9DFC9;
+    --paper: #F7F1E6;
+    --paper-dark: #DDD0BC;
+    --paper-border: #CDBBA5;
+    --pomegranate: #842F42;
+    --pomegranate-light: #A45B68;
+    --literary-brown: #443B32;
+    --muted-olive: #A6A08A;
+}
+
+
+/* BODY */
+
+body {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background-color: #101B30;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+
+/* HEADINGS */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Redaction 35', serif;
+    text-transform: uppercase;
+}
+
+
+/* MAIN TITLE */
+
+h1 {
+    font-family: 'Aboreto', system-ui;
+    color: #F2C1BE;
+    font-size: 38px;
+    font-weight: 400;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    color: var(--ivory);
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    width: 100%;
+    background-color: var(--forest);
+}
+
+.container>* {
+    padding: 20px;
+}
+
+
+/* HEADER */
+
+header {
+    background: var(--navy);
+    flex: 1 0 100%;
+    order: 1;
+    border-bottom: 3px solid var(--burgundy);
+}
+
+header h1 {
+    color: var(--blush);
+}
+
+header h2 {
+    font-family: 'IM Fell English SC', serif;
+    font-size: 30px;
+    font-weight: 400;
+    text-transform: none;
+    color: var(--salmon);
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    background: var(--forest);
+    color: var(--ivory);
+    flex: 1 1 500px;
+    order: 3;
+}
+
+main h2 {
+    color: var(--blush);
+}
+
+main h3 {
+    color: var(--teal);
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background: #142C29;
+    color: var(--blush);
+    flex: 1 0 200px;
+    order: 2;
+}
+
+nav h2 {
+    color: var(--salmon);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    margin: 10px 0;
+}
+
+nav a {
+    display: block;
+    background-color: var(--navy);
+    color: var(--blush);
+    padding: 10px;
+    text-decoration: none;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+nav a:hover {
+    background-color: var(--wine);
+    color: var(--ivory);
+}
+
+
+/* ASIDE */
+
+aside {
+    background: var(--dark-green);
+    color: var(--mint);
+    flex: 1 0 200px;
+    order: 4;
+   border: 2px solid var(--teal);
+}
+
+aside h2 {
+    color: var(--salmon);
+}
+
+
+/* FOOTER */
+
+footer {
+    background: var(--burgundy);
+    color: var(--ivory);
+    flex: 1 0 100%;
+    order: 5;
+}
+
+footer h2 {
+    color: var(--blush);
+}
+
+footer a {
+    color: #96140e;
+    text-decoration: none;
+}
+
+footer a:visited {
+    color: #96140e;
+}
+
+footer a:hover {
+    color: #E66AB5;
+    text-decoration: underline;
+}
+
+
+/* AUTHOR GALLERY */
+
+.artist-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+/* TWO-COLUMN AUTHOR GRID */
+
+.artist {
+    flex: 0 1 calc(50% - 10px);
+    text-align: center;
+    background-color: var(--dark-green);
+    padding: 12px;
+    border: 2px solid var(--teal);
+}
+
+.artist img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.artist a {
+    color: var(--blush);
+    text-decoration: none;
+}
+
+.artist h3 {
+    color: var(--salmon);
+    font-family: 'Redaction 35', serif;
+}
+
+.artist a:hover {
+    color: var(--mint);
+}
+
+.artist:hover {
+    background-color: var(--plum);
+    border-color: var(--wine);
+}
+
+
+/* AUTHOR BIOGRAPHIES */
+
+.artist-bio {
+    line-height: 1.7;
+}
+
+
+/* FLOATING IMAGE */
+
+.floating-image {
+    float: right;
+    width: 40%;
+    max-width: 320px;
+    height: auto;
+    margin: 8px 0 20px 24px;
+    border: 3px solid var(--burgundy);
+}
+
+
+/* STOP TEXT WRAPPING AROUND IMAGE */
+
+.clear-float {
+    clear: both;
+}
+
+
+/* LINKS */
+
+main a {
+    color: var(--teal);
+    font-weight: bold;
+}
+
+main a:hover {
+    color: var(--salmon);
+}
+
+
+/* DECORATIVE FONTS */
+
+.decorative-text {
+    font-family: 'Almendra', serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.tangerine-text {
+    font-family: 'Tangerine', cursive;
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+/* QUOTATIONS */
+
+blockquote {
+    color: var(--salmon);
+    font-family: 'Almendra', serif;
+    font-size: 30px;
+    line-height: 1.4;
+    border-left: 3px solid var(--burgundy);
+    padding-left: 20px;
+}
+
+
+/* BOOK ANIMATION */
+
+@keyframes openBook {
+    0% {
+        transform: rotateY(0deg);
+    }
+
+    50% {
+        transform: rotateY(-160deg);
+    }
+
+    100% {
+        transform: rotateY(0deg);
+    }
+}
+
+
+/* BOOK */
+
+.book {
+    width: 180px;
+    height: 230px;
+    margin: 60px auto;
+    position: relative;
+    perspective: 800px;
+    background-color: var(--ivory);
+    border: 4px solid var(--burgundy);
+}
+
+
+/* INSIDE PAGES */
+
+.pages {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: #D8C5A9;
+    border: 3px solid #8C705D;
+}
+
+.page-left {
+    width: 50%;
+    height: 100%;
+    background-color: #EADDD5;
+    border-right: 2px solid #B7A18B;
+}
+
+.page-right {
+    width: 50%;
+    height: 100%;
+    background-color: #EADDD5;
+}
+
+
+/* FRONT COVER */
+
+.cover {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: var(--burgundy);
+    border: 4px solid var(--wine);
+    transform-origin: left;
+    animation-name: openBook;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    text-align: center;
+    padding: 20px 8px;
+}
+
+.cover h3 {
+    color: var(--blush);
+    font-size: 20px;
+}
+
+.cover p {
+    color: var(--ivory);
+    font-size: 11px;
+}
+
+
+/* BOOK CAPTION */
+
+.book-caption {
+    text-align: center;
+    color: var(--salmon);
+    font-family: 'Almendra', serif;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 400;
+}
+
+
+/* ANIMATION 2: BOOK MOVING ON A TABLE */
+
+.table {
+    width: 400px;
+    height: 300px;
+    margin: 40px auto;
+    background-color: #263B59;
+    border: 8px solid #702F45;
+    position: relative;
+}
+
+.moving-book {
+    width: 65px;
+    height: 90px;
+    background-color: #702F45;
+    border: 3px solid #EADDD5;
+    position: relative;
+    animation-name: moveBook;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes moveBook {
+    0% {
+        left: 0px;
+        top: 0px;
+    }
+
+    25% {
+        left: 320px;
+        top: 0px;
+    }
+
+    50% {
+        left: 320px;
+        top: 200px;
+    }
+
+    75% {
+        left: 0px;
+        top: 200px;
+    }
+
+    100% {
+        left: 0px;
+        top: 0px;
+    }
+}
+
+
+/* AUTHOR QUOTES */
+
+.author-quote {
+    font-family: 'Aboreto', system-ui;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: var(--mint);
+}
+
+.quote-opening {
+    font-size: 25px;
+    color: var(--salmon);
+}
+
+
+/* CLIMBING VINES */
+
+.vine {
+    position: fixed;
+    bottom: 0;
+    width: 65px;
+    height: 0;
+    z-index: 100;
+    pointer-events: none;
+}
+
+.vine-left {
+    left: 15px;
+}
+
+.vine-right {
+    right: 15px;
+}
+
+
+/* VINE STEM */
+
+.vine-stem {
+    position: absolute;
+    bottom: 0;
+    left: 30px;
+    width: 3px;
+    height: 100%;
+    background-color: #3d1110;
+    border-radius: 50%;
+}
+
+
+/* LEAVES */
+
+.leaf {
+    position: absolute;
+    width: 17px;
+    height: 9px;
+    background-color: #290d02;
+    border-radius: 100% 0 100% 0;
+    display: none;
+}
+
+.leaf1 {
+    bottom: 55px;
+    left: 30px;
+    transform: rotate(20deg);
+}
+
+.leaf2 {
+    bottom: 105px;
+    left: 13px;
+    transform: rotate(-35deg);
+    background-color: #ab1007;
+}
+
+.leaf3 {
+    bottom: 155px;
+    left: 30px;
+    transform: rotate(20deg);
+}
+
+.leaf4 {
+    bottom: 205px;
+    left: 13px;
+    transform: rotate(-35deg);
+    background-color: #890909;
+}
+
+.leaf5 {
+    bottom: 255px;
+    left: 30px;
+    transform: rotate(20deg);
+    background-color: #6e0d08;
+}
+
+.leaf6 {
+    bottom: 305px;
+    left: 13px;
+    transform: rotate(-35deg);
+}
+
+.leaf7 {
+    bottom: 355px;
+    left: 30px;
+    transform: rotate(20deg);
+}
+
+.leaf8 {
+    bottom: 405px;
+    left: 13px;
+    transform: rotate(-35deg);
+}
+
+.leaf9 {
+    bottom: 455px;
+    left: 30px;
+    transform: rotate(20deg);
+}
+
+.leaf10 {
+    bottom: 505px;
+    left: 13px;
+    transform: rotate(-35deg);
+}
+
+.leaf11 {
+    bottom: 555px;
+    left: 30px;
+    transform: rotate(20deg);
+}
+
+.leaf12 {
+    bottom: 605px;
+    left: 13px;
+    transform: rotate(-35deg);
+}
+
+.leaf13 {
+    bottom: 655px;
+    left: 30px;
+    transform: rotate(20deg);
+}
+
+.leaf14 {
+    bottom: 705px;
+    left: 13px;
+    transform: rotate(-35deg);
+}
+
+.leaf15 {
+    bottom: 755px;
+    left: 30px;
+    transform: rotate(20deg);
+}
+
+.leaf16 {
+    bottom: 805px;
+    left: 13px;
+    transform: rotate(-35deg);
+}
+
+
+/* VINE COLORS */
+
+.leaf1  { background-color: #43082B; }
+.leaf2  { background-color: #69101B; }
+.leaf3  { background-color: #8C171B; }
+.leaf4  { background-color: #43082B; }
+.leaf5  { background-color: #A52A32; }
+.leaf6  { background-color: #69101B; }
+.leaf7  { background-color: #43082B; }
+.leaf8  { background-color: #8C171B; }
+.leaf9  { background-color: #A52A32; }
+.leaf10 { background-color: #69101B; }
+.leaf11 { background-color: #43082B; }
+.leaf12 { background-color: #8C171B; }
+.leaf13 { background-color: #69101B; }
+.leaf14 { background-color: #A52A32; }
+.leaf15 { background-color: #43082B; }
+.leaf16 { background-color: #69101B; }
+
+
+/* RIGHT VINE LEAVES */
+
+.vine-right .leaf5,
+.vine-right .leaf7,
+.vine-right .leaf9,
+.vine-right .leaf11,
+.vine-right .leaf13,
+.vine-right .leaf15 {
+    left: 15px;
+    transform: rotate(-35deg);
+}
+
+.vine-right .leaf2,
+.vine-right .leaf4,
+.vine-right .leaf6,
+.vine-right .leaf8,
+.vine-right .leaf10,
+.vine-right .leaf12,
+.vine-right .leaf14,
+.vine-right .leaf16 {
+    left: 30px;
+    transform: rotate(20deg);
+}
+
+
+/* =========================================
+   POETRY FRIDGE
+========================================= */
+
+
+/* POETRY PAGE */
+
+.poetry-page {
+    max-width: 1050px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--parchment);
+    color: var(--literary-brown);
+    border: 2px solid var(--burgundy);
+}
+
+
+/* POETRY HEADER */
+
+.poetry-header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    border-bottom: 1px solid var(--paper-border);
+}
+
+.poetry-header .eyebrow {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--pomegranate);
+}
+
+.poetry-header h1 {
+    font-family: 'IM Fell English SC', serif;
+    font-size: 52px;
+    font-weight: 400;
+    color: var(--pomegranate);
+    text-transform: none;
+    margin: 18px 0 8px;
+}
+
+.poetry-header .author {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--pomegranate-light);
+    margin: 12px 0;
+}
+
+.poetry-header .introduction {
+    max-width: 430px;
+    margin: 20px auto 5px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--literary-brown);
+}
+
+
+/* INSTRUCTIONS */
+
+.poetry-page .instructions {
+    text-align: center;
+    margin: 25px 0;
+    color: var(--literary-brown);
+}
+
+.poetry-page .instructions h2 {
+    font-family: 'IM Fell English SC', serif;
+    font-weight: 400;
+    font-size: 25px;
+    color: var(--pomegranate);
+    text-transform: none;
+}
+
+.poetry-page .instructions p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* BUTTONS */
+
+.poetry-page .controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.poetry-page .controls button {
+    background: var(--paper-dark);
+    border: 1px solid var(--pomegranate-light);
+    color: var(--literary-brown);
+    padding: 11px 18px;
+    font-family: 'Space Grotesk', sans-serif;
+    cursor: pointer;
+}
+
+.poetry-page .controls button:hover {
+    background: var(--pomegranate);
+    color: var(--paper);
+}
+
+
+
+/* FRIDGE */
+
+.poetry-page #fridge {
+    background-color: transparent;
+    background-image: url("images/fridge.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 8px solid var(--paper-border);
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 8px 20px rgba(65, 48, 30, 0.12);
+}
+
+
+/* FRIDGE LABEL */
+
+.poetry-page .fridge-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--pomegranate);
+    border-bottom: 1px solid var(--paper-border);
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+
+/* POEM WORKSPACE */
+
+.poetry-page #poem-workspace {
+    position: relative;
+    min-height: 1750px;
+    background-color: transparent;
+    padding: 12px;
+    border: 1px solid var(--paper-border);
+}
+
+/* POEM LINES */
+
+.poetry-page .poem-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    min-height: 32px;
+    margin-bottom: 5px;
+}
+
+.poetry-page .poem-line.empty-line {
+    min-height: 18px;
+    margin-bottom: 10px;
+}
+
+
+/* WORD MAGNETS */
+
+.poetry-page .word-magnet {
+    display: inline-block;
+    position: relative;
+    background-color: #f6f4f0;
+    color: var(--literary-brown);
+    padding: 5px 9px;
+    border: 1px solid #989693;
+    border-radius: 3px;
+    box-shadow: 1px 2px 3px rgba(65, 48, 30, 0.15);
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.poetry-page .word-magnet:hover {
+    background-color: #e2d6cc;
+    border-color: var(--pomegranate-light);
+}
+
+.poetry-page .word-magnet.dragging {
+    cursor: grabbing;
+    box-shadow: 3px 5px 9px rgba(65, 48, 30, 0.25);
+    z-index: 1000;
+    background-color: #E8C9C4;
+}
+
+
+/* BOTTOM NOTE */
+
+.poetry-page .bottom-note {
+    text-align: center;
+    font-family: 'Luxurious Script', cursive;
+    font-size: 25px;
+    color: var(--pomegranate);
+    margin: 30px;
+}
+
+
+/* POETRY FOOTER */
+
+.poetry-page .poetry-footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid var(--paper-border);
+}
+
+.poetry-page .poetry-footer a {
+    color: var(--pomegranate);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.poetry-page .poetry-footer a:hover {
+    color: var(--burgundy);
+    text-decoration: underline;
+}
+
+
+/* POETRY PAGE BODY */
+
+body.poetry-body {
+    display: block;
+    padding: 30px 15px;
+    background-color: var(--navy);
+}
+
+/* =================================
+   LITERARY TREE
+================================= */
+
+
+#taste-map {
+    width: 100%;
+    min-height: 100vh;
+    padding: 45px 2%;
+    text-align: center;
+    background-color: var(--paper);
+    box-sizing: border-box;
+}
+
+#literary-tree {
+   position: relative;
+    width: 100%;
+    max-width: none;
+    margin: 20px auto;
+    overflow: visible;
+}
+
+#literary-tree canvas {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 auto;
+}
+
+/* =================================
+   LITERARY TREE PAGE LAYOUT FIX
+================================= */
+
+body.literary-tree-body {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: var(--navy);
+}
+
+/* HEADER AND NAVIGATION */
+
+.literary-tree-body header {
+    display: block;
+    width: 100%;
+}
+
+.literary-tree-body nav {
+    display: flex;
+    flex: none;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 20px;
+}
+
+/* MAIN CONTENT */
+
+.literary-tree-body main {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    flex: none;
+    background-color: var(--paper);
+}
+
+/* TREE SECTION */
+
+.literary-tree-body #taste-map {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 35px 3%;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: var(--paper);
+}
+
+.literary-tree-body #taste-map h1 {
+    font-family: 'IM Fell English SC', serif;
+    font-size: 46px;
+    color: var(--pomegranate);
+    margin: 15px 0 20px;
+}
+
+.literary-tree-body #taste-map p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: var(--literary-brown);
+    line-height: 1.7;
+}
+
+/* P5 CANVAS */
+
+.literary-tree-body #literary-tree {
+    width: 100%;
+    max-width: none;
+    margin: 20px auto;
+    padding: 0;
+}
+
+.literary-tree-body #literary-tree canvas {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 auto;
+}
+
+/* FOOTER */
+
+.literary-tree-body footer {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: var(--burgundy);
+}
+aside a,
+aside a:visited {
+    color: var(--pomegranate);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+aside a:hover {
+    color: var(--burgundy);
+}
+.aside-image {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 15px auto 20px;
+}
+/* WORKS CITED PAGE LAYOUT */
+
+body.works-cited-body {
+    display: block;
+    width: 100%;
+    margin: 0;
+}
+
+.works-cited-body header {
+    width: 100%;
+}
+
+.works-cited-body nav {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.works-cited-body main {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    padding: 30px 5%;
+    box-sizing: border-box;
+}
+
+.works-cited-body #works-cited {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 25px 35px;
+    box-sizing: border-box;
+    line-height: 1.6;
+}
+
+.works-cited-body #works-cited h1 {
+    margin-bottom: 15px;
+}
+
+.works-cited-body #works-cited h2 {
+    margin: 28px 0 12px;
+}
+
+.works-cited-body #works-cited ul {
+    padding-left: 25px;
+    margin: 0;
+}
+
+.works-cited-body #works-cited li {
+    margin-bottom: 10px;
+}
+
+.works-cited-body footer {
+    display: block;
+    width: 100%;
+}
