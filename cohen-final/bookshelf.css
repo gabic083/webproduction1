@@ -1,0 +1,419 @@
+
+/* =================================
+   THE LITTLE LIBRARY
+================================= */
+
+#library-room {
+    position: relative;
+    min-height: 950px;
+    overflow: hidden;
+
+    background-color: #38251d;
+    background-image:
+        linear-gradient(90deg, #241710 2%, transparent 12%, transparent 88%, #241710 98%);
+
+    border-left: 12px solid #21140f;
+    border-right: 12px solid #21140f;
+
+    box-sizing: border-box;
+    color: #e6d2b5;
+}
+
+/* LIBRARY TITLE */
+
+#library-room .library-title {
+    text-align: center;
+    padding-top: 25px;
+    margin-bottom: 5px;
+
+    font-family: Georgia, serif;
+    font-size: 36px;
+    letter-spacing: 3px;
+
+    color: #e5c89d;
+}
+
+#library-room .library-subtitle {
+    text-align: center;
+    margin-top: 0;
+    color: #b99a77;
+    font-style: italic;
+}
+
+
+/* =================================
+   BOOKSHELVES
+================================= */
+
+.bookshelf {
+    position: absolute;
+    top: 150px;
+
+    width: 21%;
+    height: 610px;
+
+    background-color: #573725;
+    border: 8px solid #29190f;
+
+    box-sizing: border-box;
+    padding: 12px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+
+    gap: 8px 5px;
+
+    z-index: 3;
+}
+
+#left-container {
+    left: 3%;
+}
+
+#right-container {
+    right: 3%;
+}
+
+
+/* INDIVIDUAL BOOK SPACES */
+
+.book-holder {
+    position: relative;
+    height: 100%;
+
+    background-color: #40271b;
+    border-bottom: 9px solid #8b6039;
+
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   BOOKS
+================================= */
+
+.book {
+    position: absolute;
+
+    height: 85%;
+    width: 100%;
+
+    bottom: 0;
+    left: 0;
+
+    cursor: grab;
+    z-index: 5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book:active {
+    cursor: grabbing;
+}
+
+/* BOOK SPINE */
+
+.book-spine {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    z-index: 2;
+}
+
+/* FRONT COVER - HIDDEN INITIALLY */
+
+.book-cover {
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+
+/* =================================
+   FIREPLACE
+================================= */
+
+#fireplace {
+    position: absolute;
+    width: 25%;
+    height: 270px;
+    top: 190px;
+    left: 37.5%;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* MANTEL */
+
+.fireplace-mantel {
+    width: 110%;
+    height: 17px;
+    background-color: #704832;
+    border-bottom: 4px solid #29190f;
+    border-radius: 3px;
+}
+
+/* STONE SURROUND */
+
+.fireplace-surround {
+    width: 85%;
+    height: 190px;
+    background-color: #9a8065;
+    border: 8px solid #493123;
+    border-top: none;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 12px;
+}
+
+/* FIREPLACE OPENING */
+
+.fireplace-opening {
+    width: 75%;
+    height: 145px;
+    background-color: #1c120e;
+    border: 5px solid #493123;
+    border-radius: 50% 50% 3px 3px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+/* SIMPLE FLAME */
+/* FIREPLACE FLAME */
+
+.flame {
+    width: 38px;
+    height: 65px;
+    margin-bottom: 8px;
+    background-color: #bd6338;
+    border-radius: 50% 50% 45% 45%;
+    transform: rotate(45deg);
+    box-shadow: 0 0 12px #bd6338;
+    animation: flicker 1.5s ease-in-out infinite alternate;
+}
+
+/* FLAME FLICKER ANIMATION */
+
+@keyframes flicker {
+    0% {
+        transform: rotate(45deg) scale(1);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: rotate(40deg) scale(1.12);
+        opacity: 1;
+    }
+}
+
+/* HEARTH */
+
+.fireplace-hearth {
+    width: 100%;
+    height: 13px;
+    background-color: #493123;
+    border-bottom: 4px solid #29190f;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    #fireplace {
+        width: 30%;
+        left: 35%;
+        height: 220px;
+    }
+
+    .fireplace-surround {
+        height: 160px;
+    }
+
+    .fireplace-opening {
+        height: 120px;
+    }
+}
+
+/* =================================
+   READING TABLE
+================================= */
+
+#reading-table {
+    position: absolute;
+
+    width: 40%;
+    height: 19%;
+
+    bottom: 3%;
+    left: 30%;
+
+    background-color: #68432d;
+    border: 9px solid #29190f;
+    border-radius: 5px;
+
+    box-sizing: border-box;
+    text-align: center;
+
+    z-index: 4;
+}
+
+#reading-table h2 {
+    color: #e5c89d;
+    font-size: 18px;
+    margin-top: 12px;
+    letter-spacing: 2px;
+}
+
+/* SELECTED BOOK SPACE */
+
+#table-book {
+    position: relative;
+    margin: 0 auto;
+}
+
+/* AUTHOR SCREEN */
+
+#author-screen {
+    display: none;
+}
+
+
+/* =================================
+   SMALL SCREEN ADJUSTMENTS
+================================= */
+
+@media (max-width: 700px) {
+
+    #library-room {
+        min-height: 850px;
+    }
+
+    #library-room .library-title {
+        font-size: 24px;
+    }
+
+    .bookshelf {
+        width: 23%;
+        height: 55%;
+    }
+
+    #fireplace {
+        width: 30%;
+        left: 35%;
+    }
+
+    #reading-table {
+        width: 44%;
+        left: 28%;
+    }
+
+}
+/* GIVE THE LIBRARY MORE ROOM */
+
+body {
+    display: block;
+}
+
+.container {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+}
+
+.container nav {
+    flex: 0 0 20%;
+}
+
+.container #library-room {
+    flex: 1 1 80%;
+    min-width: 0;
+    min-height: 1000px;
+}
+#library-room .book {
+    touch-action: none;
+    user-select: none;
+}
+
+#library-room .book img {
+    pointer-events: none;
+}
+
+/* FIX BOOK SPINES AND COVERS */
+
+.book {
+    overflow: visible;
+}
+
+.book-spine {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    transform: none;
+}
+
+.book-cover {
+    position: relative;
+    z-index: 3;
+    max-height: 100%;
+}
+
+/* KEEP DRAGGED BOOK ABOVE EVERYTHING */
+
+#library-room {
+    isolation: auto;
+}
+
+#reading-table {
+    position: absolute;
+    z-index: 4;
+    bottom: 180px;
+}
+
+/* BOOK RESTING ON THE TABLE */
+
+#table-book {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 110px;
+}
+
+#table-book .landed-book {
+    position: relative;
+    width: 75px;
+    height: 110px;
+    bottom: auto;
+    left: auto;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#table-book .landed-book .book-cover {
+    display: block;
+    width: auto;
+    height: 100%;
+    max-width: 75px;
+    object-fit: contain;
+}
+
+#table-book .landed-book .book-cover {
+    display: block;
+    height: 110px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
